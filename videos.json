@@ -1,0 +1,9 @@
+{
+  "videos": [
+    {
+      "title": "Новое видео",
+      "url": "https://example.com/video.mp4",
+      "duration": 45
+    }
+  ]
+}
